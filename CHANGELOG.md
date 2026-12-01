@@ -1,3 +1,7 @@
+## v261130-223714 — 30 Nov 2026 22:37
+
+- Perbaikan Aplikasi
+
 ## v261110-153022 — 10 Nov 2026 15:30
 
 - Optimalisasi sistem pemberitahuan dan efisiensi sinkronisasi data.
@@ -187,6 +191,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 

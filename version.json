@@ -1,10 +1,10 @@
 {
-  "version": "261110-153022",
-  "versionCode": 58635022,
+  "version": "261130-223714",
+  "versionCode": 60388634,
   "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/latest/download/com.noraji.nznoraji-Signed.apk",
-  "changelog": "• Optimalisasi sistem pemberitahuan dan efisiensi sinkronisasi data.<br/>• Peningkatan performa pemuatan halaman aplikasi.",
-  "commit": "413071e",
-  "publishedAt": "2026-11-10T15:34:52+07:00",
-  "sha256": "d58b8032c7357eb33e79db0b3ac57d759370213b9cbe2ced761044adf5708e40",
-  "size": 41364404
+  "changelog": "• Perbaikan Aplikasi",
+  "commit": "98f782b",
+  "publishedAt": "2026-12-01T11:17:23+07:00",
+  "sha256": "2c76988fef2f1b4aa035082224e2d3c4821c4ec5b367a58611a93720fc1ebad9",
+  "size": 40992983
 }
