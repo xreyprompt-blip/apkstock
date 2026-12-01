@@ -1,3 +1,11 @@
+## v261201-193603 — 01 Dec 2026 19:36
+
+- Halaman baru transfer antar gudang dengan pengingat pesanan di beranda
+- Catatan pada halaman stock kini bisa dibuka dengan tap di HP
+- Perkiraan satuan catatan tampil di halaman stock dan riwayat perubahan lebih rinci
+- Dukungan pindah unit untuk staf kantor multi-unit dan pembatasan akses divisi
+- Perbaikan sinkronisasi transfer gudang dan penyimpanan order barang bersama
+
 ## v261130-223714 — 30 Nov 2026 22:37
 
 - Perbaikan Aplikasi
@@ -191,6 +199,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 

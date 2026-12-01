@@ -1,10 +1,10 @@
 {
-  "version": "261130-223714",
-  "versionCode": 60388634,
+  "version": "261201-193603",
+  "versionCode": 60464163,
   "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/latest/download/com.noraji.nznoraji-Signed.apk",
-  "changelog": "• Perbaikan Aplikasi",
-  "commit": "98f782b",
-  "publishedAt": "2026-12-01T11:17:23+07:00",
-  "sha256": "2c76988fef2f1b4aa035082224e2d3c4821c4ec5b367a58611a93720fc1ebad9",
-  "size": 40992983
+  "changelog": "• <b>[Baru]</b> Halaman baru transfer antar gudang dengan pengingat pesanan di beranda<br/>• <b>[Baru]</b> Catatan pada halaman stock kini bisa dibuka dengan tap di HP<br/>• <b>[Baru]</b> Perkiraan satuan catatan tampil di halaman stock dan riwayat perubahan lebih rinci<br/>• <b>[Baru]</b> Dukungan pindah unit untuk staf kantor multi-unit dan pembatasan akses divisi<br/>• <b>[Baru]</b> Perbaikan sinkronisasi transfer gudang dan penyimpanan order barang bersama<br/>• Perbaikan Aplikasi",
+  "commit": "66cf25f",
+  "publishedAt": "2026-12-01T19:37:03+07:00",
+  "sha256": "611e154175561c92536823f4262a366cb1736d811fbcad91436b4497ec6ef9b3",
+  "size": 41442228
 }
