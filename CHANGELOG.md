@@ -1,3 +1,11 @@
+## v261202-111722 — 02 Dec 2026 11:17
+
+- Transfer antar gudang kini digabung di halaman Tambahan dan Transfer
+- Pemisahan kolom Order Beli dan Order Gudang di halaman Stock Gudang
+- Halaman laporan baru Order Beli dan Pembelian & Konsumsi Lapak
+- Penyempurnaan tampilan catatan pesanan, satuan otomatis, dan menu laporan
+- Peningkatan kecepatan muat beranda dan akurasi sisa gudang
+
 ## v261201-193603 — 01 Dec 2026 19:36
 
 - Halaman baru transfer antar gudang dengan pengingat pesanan di beranda
@@ -199,6 +207,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
