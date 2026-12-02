@@ -1,3 +1,7 @@
+## v261202-190652 — 02 Dec 2026 19:06
+
+- Pengiriman langsung dari Gudang Noraji untuk barang cabang tanpa gudang lokal
+
 ## v261202-111722 — 02 Dec 2026 11:17
 
 - Transfer antar gudang kini digabung di halaman Tambahan dan Transfer
@@ -207,6 +211,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 

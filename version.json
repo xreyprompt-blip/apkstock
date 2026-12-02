@@ -1,10 +1,10 @@
 {
-  "version": "261202-111722",
-  "versionCode": 60520642,
+  "version": "261202-190652",
+  "versionCode": 60548812,
   "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/latest/download/com.noraji.nznoraji-Signed.apk",
-  "changelog": "• <b>[Baru]</b> Transfer antar gudang kini digabung di halaman Tambahan dan Transfer<br/>• <b>[Baru]</b> Pemisahan kolom Order Beli dan Order Gudang di halaman Stock Gudang<br/>• <b>[Baru]</b> Halaman laporan baru Order Beli dan Pembelian &amp; Konsumsi Lapak<br/>• <b>[Baru]</b> Penyempurnaan tampilan catatan pesanan, satuan otomatis, dan menu laporan<br/>• <b>[Baru]</b> Peningkatan kecepatan muat beranda dan akurasi sisa gudang<br/>• Halaman baru transfer antar gudang dengan pengingat pesanan di beranda<br/>• Catatan pada halaman stock kini bisa dibuka dengan tap di HP<br/>• Perkiraan satuan catatan tampil di halaman stock dan riwayat perubahan lebih rinci<br/>• Dukungan pindah unit untuk staf kantor multi-unit dan pembatasan akses divisi<br/>• Perbaikan sinkronisasi transfer gudang dan penyimpanan order barang bersama",
-  "commit": "ce7b16f",
-  "publishedAt": "2026-12-02T11:18:44+07:00",
-  "sha256": "d254ed898041c0581ac608552a839c7c989dc86d2e7a3fbd2a4fb0ed8e7ecf7c",
-  "size": 41033943
+  "changelog": "• <b>[Baru]</b> Pengiriman langsung dari Gudang Noraji untuk barang cabang tanpa gudang lokal<br/>• Transfer antar gudang kini digabung di halaman Tambahan dan Transfer<br/>• Pemisahan kolom Order Beli dan Order Gudang di halaman Stock Gudang<br/>• Halaman laporan baru Order Beli dan Pembelian &amp; Konsumsi Lapak<br/>• Penyempurnaan tampilan catatan pesanan, satuan otomatis, dan menu laporan<br/>• Peningkatan kecepatan muat beranda dan akurasi sisa gudang<br/>• Halaman baru transfer antar gudang dengan pengingat pesanan di beranda<br/>• Catatan pada halaman stock kini bisa dibuka dengan tap di HP<br/>• Perkiraan satuan catatan tampil di halaman stock dan riwayat perubahan lebih rinci<br/>• Dukungan pindah unit untuk staf kantor multi-unit dan pembatasan akses divisi",
+  "commit": "706044e",
+  "publishedAt": "2026-12-02T19:11:16+07:00",
+  "sha256": "d2390c15aff4f074e17d760e79d3b6054281eac4500046df2bcf63a51d77d89d",
+  "size": 41466804
 }
