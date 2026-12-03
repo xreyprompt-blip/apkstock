@@ -1,10 +1,10 @@
 {
-  "version": "261202-190652",
-  "versionCode": 60548812,
+  "version": "261203-105233",
+  "versionCode": 60605553,
   "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/latest/download/com.noraji.nznoraji-Signed.apk",
-  "changelog": "• <b>[Baru]</b> Pengiriman langsung dari Gudang Noraji untuk barang cabang tanpa gudang lokal<br/>• Transfer antar gudang kini digabung di halaman Tambahan dan Transfer<br/>• Pemisahan kolom Order Beli dan Order Gudang di halaman Stock Gudang<br/>• Halaman laporan baru Order Beli dan Pembelian &amp; Konsumsi Lapak<br/>• Penyempurnaan tampilan catatan pesanan, satuan otomatis, dan menu laporan<br/>• Peningkatan kecepatan muat beranda dan akurasi sisa gudang<br/>• Halaman baru transfer antar gudang dengan pengingat pesanan di beranda<br/>• Catatan pada halaman stock kini bisa dibuka dengan tap di HP<br/>• Perkiraan satuan catatan tampil di halaman stock dan riwayat perubahan lebih rinci<br/>• Dukungan pindah unit untuk staf kantor multi-unit dan pembatasan akses divisi",
-  "commit": "706044e",
-  "publishedAt": "2026-12-02T19:11:16+07:00",
-  "sha256": "d2390c15aff4f074e17d760e79d3b6054281eac4500046df2bcf63a51d77d89d",
-  "size": 41466804
+  "changelog": "• <b>[Baru]</b> Fitur ACC Order Beli untuk Gudang dan Lapak lengkap dengan hak akses divisi Order Beli dan pilihan Tipe Order Gudang atau Beli<br/>• <b>[Baru]</b> Notifikasi di Beranda saat ada pesanan belum di-ACC di unit terhubung lain serta badge unit aktif di menu samping<br/>• <b>[Baru]</b> Rincian Terpakai di Stock Gudang kini bisa dibuka lewat tap dialog, kolom Order Gudang di depan Order Beli, dan input desimal seragam pakai titik<br/>• Pengiriman langsung dari Gudang Noraji untuk barang cabang tanpa gudang lokal<br/>• Transfer antar gudang kini digabung di halaman Tambahan dan Transfer<br/>• Pemisahan kolom Order Beli dan Order Gudang di halaman Stock Gudang<br/>• Halaman laporan baru Order Beli dan Pembelian &amp; Konsumsi Lapak<br/>• Penyempurnaan tampilan catatan pesanan, satuan otomatis, dan menu laporan<br/>• Peningkatan kecepatan muat beranda dan akurasi sisa gudang<br/>• Halaman baru transfer antar gudang dengan pengingat pesanan di beranda",
+  "commit": "d238d28",
+  "publishedAt": "2026-12-03T10:55:01+07:00",
+  "sha256": "3fa8a2547c7c187b6a58ec60428a42d9cc3cde0a2b303a60aa0e9679bd8c5600",
+  "size": 41046231
 }

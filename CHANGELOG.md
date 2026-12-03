@@ -1,3 +1,9 @@
+## v261203-105233 — 03 Dec 2026 10:52
+
+- Fitur ACC Order Beli untuk Gudang dan Lapak lengkap dengan hak akses divisi Order Beli dan pilihan Tipe Order Gudang atau Beli
+- Notifikasi di Beranda saat ada pesanan belum di-ACC di unit terhubung lain serta badge unit aktif di menu samping
+- Rincian Terpakai di Stock Gudang kini bisa dibuka lewat tap dialog, kolom Order Gudang di depan Order Beli, dan input desimal seragam pakai titik
+
 ## v261202-190652 — 02 Dec 2026 19:06
 
 - Pengiriman langsung dari Gudang Noraji untuk barang cabang tanpa gudang lokal
@@ -211,6 +217,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
