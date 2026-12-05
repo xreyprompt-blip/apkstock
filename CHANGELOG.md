@@ -1,3 +1,10 @@
+## v261205-082352 — 05 Dec 2026 08:23
+
+- Pesanan lapak lintas unit kini diarahkan ke unit tujuan lengkap dengan ACC dan notifikasi di Beranda
+- Pengiriman dan transfer stok antar gudang cabang serta pemisahan ACC per unit tujuan
+- Fitur input dan edit Konsumsi khusus untuk barang yang diizinkan di Stock Lapak
+- Pencatatan riwayat aktivitas yang lebih lengkap untuk perubahan stok, order, transfer, dan data barang
+
 ## v261203-105233 — 03 Dec 2026 10:52
 
 - Fitur ACC Order Beli untuk Gudang dan Lapak lengkap dengan hak akses divisi Order Beli dan pilihan Tipe Order Gudang atau Beli
@@ -217,6 +224,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
