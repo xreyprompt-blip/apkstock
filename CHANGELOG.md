@@ -1,3 +1,7 @@
+## v261205-192912 — 05 Dec 2026 19:29
+
+- Simpan dan hapus data Barang serta Resep kini lebih cepat, serta perbaikan reset pengaturan saat resep dihapus
+
 ## v261205-082352 — 05 Dec 2026 08:23
 
 - Pesanan lapak lintas unit kini diarahkan ke unit tujuan lengkap dengan ACC dan notifikasi di Beranda
@@ -224,6 +228,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 

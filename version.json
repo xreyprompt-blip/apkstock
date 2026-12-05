@@ -1,10 +1,10 @@
 {
-  "version": "261205-082352",
-  "versionCode": 60769432,
+  "version": "261205-192912",
+  "versionCode": 60809352,
   "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/latest/download/com.noraji.nznoraji-Signed.apk",
-  "changelog": "• <b>[Baru]</b> Pesanan lapak lintas unit kini diarahkan ke unit tujuan lengkap dengan ACC dan notifikasi di Beranda<br/>• <b>[Baru]</b> Pengiriman dan transfer stok antar gudang cabang serta pemisahan ACC per unit tujuan<br/>• <b>[Baru]</b> Fitur input dan edit Konsumsi khusus untuk barang yang diizinkan di Stock Lapak<br/>• <b>[Baru]</b> Pencatatan riwayat aktivitas yang lebih lengkap untuk perubahan stok, order, transfer, dan data barang<br/>• Fitur ACC Order Beli untuk Gudang dan Lapak lengkap dengan hak akses divisi Order Beli dan pilihan Tipe Order Gudang atau Beli<br/>• Notifikasi di Beranda saat ada pesanan belum di-ACC di unit terhubung lain serta badge unit aktif di menu samping<br/>• Rincian Terpakai di Stock Gudang kini bisa dibuka lewat tap dialog, kolom Order Gudang di depan Order Beli, dan input desimal seragam pakai titik",
-  "commit": "6c9ba15",
-  "publishedAt": "2026-12-05T08:25:05+07:00",
-  "sha256": "7a12629cbda061fcf69c2233eeec852b6fa30d6dfa3e92858aa3130af79227f8",
-  "size": 41495476
+  "changelog": "• <b>[Baru]</b> Simpan dan hapus data Barang serta Resep kini lebih cepat, serta perbaikan reset pengaturan saat resep dihapus<br/>• Pesanan lapak lintas unit kini diarahkan ke unit tujuan lengkap dengan ACC dan notifikasi di Beranda<br/>• Pengiriman dan transfer stok antar gudang cabang serta pemisahan ACC per unit tujuan<br/>• Fitur input dan edit Konsumsi khusus untuk barang yang diizinkan di Stock Lapak<br/>• Pencatatan riwayat aktivitas yang lebih lengkap untuk perubahan stok, order, transfer, dan data barang",
+  "commit": "837c484",
+  "publishedAt": "2026-12-05T19:30:27+07:00",
+  "sha256": "4b94a87500d7fd51f62ece7497faa273d92778f209fbb4498bb3dd1628484a3f",
+  "size": 41062615
 }
