@@ -1,10 +1,10 @@
 {
-  "version": "261205-192912",
-  "versionCode": 60809352,
+  "version": "261206-205424",
+  "versionCode": 60900864,
   "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/latest/download/com.noraji.nznoraji-Signed.apk",
-  "changelog": "• <b>[Baru]</b> Simpan dan hapus data Barang serta Resep kini lebih cepat, serta perbaikan reset pengaturan saat resep dihapus<br/>• Pesanan lapak lintas unit kini diarahkan ke unit tujuan lengkap dengan ACC dan notifikasi di Beranda<br/>• Pengiriman dan transfer stok antar gudang cabang serta pemisahan ACC per unit tujuan<br/>• Fitur input dan edit Konsumsi khusus untuk barang yang diizinkan di Stock Lapak<br/>• Pencatatan riwayat aktivitas yang lebih lengkap untuk perubahan stok, order, transfer, dan data barang",
-  "commit": "837c484",
-  "publishedAt": "2026-12-05T19:30:27+07:00",
-  "sha256": "4b94a87500d7fd51f62ece7497faa273d92778f209fbb4498bb3dd1628484a3f",
-  "size": 41062615
+  "changelog": "• <b>[Baru]</b> Kolom Operator di Stock Lapak kini menampilkan jam input WIB dan bisa diklik untuk melihat riwayat aktivitas<br/>• <b>[Baru]</b> Pembatasan hak edit dan hapus di Terima Barang dan Transfer Unit agar hanya pengirim atau Admin yang dapat mengubah data, serta Konsumsi tetap bisa diedit oleh lapak<br/>• <b>[Baru]</b> Perbaikan tampilan catatan target produksi lebih luas, info pemakaian bahan resep di Stock Lapak, dan sinkronisasi POS otomatis khusus POS lokal<br/>• Simpan dan hapus data Barang serta Resep kini lebih cepat, serta perbaikan reset pengaturan saat resep dihapus<br/>• Pesanan lapak lintas unit kini diarahkan ke unit tujuan lengkap dengan ACC dan notifikasi di Beranda<br/>• Pengiriman dan transfer stok antar gudang cabang serta pemisahan ACC per unit tujuan<br/>• Fitur input dan edit Konsumsi khusus untuk barang yang diizinkan di Stock Lapak<br/>• Pencatatan riwayat aktivitas yang lebih lengkap untuk perubahan stok, order, transfer, dan data barang",
+  "commit": "f8b0f8b",
+  "publishedAt": "2026-12-06T20:55:20+07:00",
+  "sha256": "0a908ace90a5d6ba834d8c386b1ffaf936adb59fd5d64e0d5ab95e5d546671b5",
+  "size": 41499572
 }

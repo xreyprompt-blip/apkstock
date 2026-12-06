@@ -1,3 +1,9 @@
+## v261206-205424 — 06 Dec 2026 20:54
+
+- Kolom Operator di Stock Lapak kini menampilkan jam input WIB dan bisa diklik untuk melihat riwayat aktivitas
+- Pembatasan hak edit dan hapus di Terima Barang dan Transfer Unit agar hanya pengirim atau Admin yang dapat mengubah data, serta Konsumsi tetap bisa diedit oleh lapak
+- Perbaikan tampilan catatan target produksi lebih luas, info pemakaian bahan resep di Stock Lapak, dan sinkronisasi POS otomatis khusus POS lokal
+
 ## v261205-192912 — 05 Dec 2026 19:29
 
 - Simpan dan hapus data Barang serta Resep kini lebih cepat, serta perbaikan reset pengaturan saat resep dihapus
@@ -228,6 +234,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
