@@ -1,3 +1,9 @@
+## v261207-135337 — 07 Dec 2026 13:53
+
+- Input produksi resep di Stock Lapak kini mendukung input bahan adonan dengan patokan estimasi, input hasil jadi aktual, dan selisih hasil produksi
+- Pengiriman tambahan tanpa order dari Gudang kini khusus oleh bagian ACC Gudang atau Admin, serta pengelompokan pilihan Tujuan per unit usaha di Tambahan dan Transfer
+- Dukungan lepas barang gabungan yang belum terpakai di Inventory Gabungan serta peningkatan kecepatan dan akurasi hitung resep di Stock Lapak
+
 ## v261206-205424 — 06 Dec 2026 20:54
 
 - Kolom Operator di Stock Lapak kini menampilkan jam input WIB dan bisa diklik untuk melihat riwayat aktivitas
@@ -234,6 +240,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
