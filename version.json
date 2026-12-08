@@ -1,10 +1,10 @@
 {
-  "version": "261207-135337",
-  "versionCode": 60962017,
+  "version": "261208-120329",
+  "versionCode": 61041809,
   "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/latest/download/com.noraji.nznoraji-Signed.apk",
-  "changelog": "• <b>[Baru]</b> Input produksi resep di Stock Lapak kini mendukung input bahan adonan dengan patokan estimasi, input hasil jadi aktual, dan selisih hasil produksi<br/>• <b>[Baru]</b> Pengiriman tambahan tanpa order dari Gudang kini khusus oleh bagian ACC Gudang atau Admin, serta pengelompokan pilihan Tujuan per unit usaha di Tambahan dan Transfer<br/>• <b>[Baru]</b> Dukungan lepas barang gabungan yang belum terpakai di Inventory Gabungan serta peningkatan kecepatan dan akurasi hitung resep di Stock Lapak<br/>• Kolom Operator di Stock Lapak kini menampilkan jam input WIB dan bisa diklik untuk melihat riwayat aktivitas<br/>• Pembatasan hak edit dan hapus di Terima Barang dan Transfer Unit agar hanya pengirim atau Admin yang dapat mengubah data, serta Konsumsi tetap bisa diedit oleh lapak<br/>• Perbaikan tampilan catatan target produksi lebih luas, info pemakaian bahan resep di Stock Lapak, dan sinkronisasi POS otomatis khusus POS lokal<br/>• Simpan dan hapus data Barang serta Resep kini lebih cepat, serta perbaikan reset pengaturan saat resep dihapus",
-  "commit": "cc2a808",
-  "publishedAt": "2026-12-07T13:54:58+07:00",
-  "sha256": "c9a0656eee8d430cf307d1696c39be432876fb110e62e8fa945043259aaddc5f",
-  "size": 41074903
+  "changelog": "• <b>[Baru]</b> Dukungan Hasil Sampingan pada resep yang otomatis menambah stok barang sampingan di Stock Produksi, Stock Lapak, dan Laporan Pemakaian Barang<br/>• <b>[Baru]</b> Tampilan estimasi gabungan Terpakai beserta rincian hitung dan Selisih pada baris Satuan Keterangan di Stock Lapak dan Stock di Lapak<br/>• <b>[Baru]</b> Rincian pemakaian bahan per menu beserta opsi estimasi resep di Stock Lapak, penyembunyian barang non-lapak dari halaman lapak, dan penyempurnaan label<br/>• Input produksi resep di Stock Lapak kini mendukung input bahan adonan dengan patokan estimasi, input hasil jadi aktual, dan selisih hasil produksi<br/>• Pengiriman tambahan tanpa order dari Gudang kini khusus oleh bagian ACC Gudang atau Admin, serta pengelompokan pilihan Tujuan per unit usaha di Tambahan dan Transfer<br/>• Dukungan lepas barang gabungan yang belum terpakai di Inventory Gabungan serta peningkatan kecepatan dan akurasi hitung resep di Stock Lapak<br/>• Kolom Operator di Stock Lapak kini menampilkan jam input WIB dan bisa diklik untuk melihat riwayat aktivitas<br/>• Pembatasan hak edit dan hapus di Terima Barang dan Transfer Unit agar hanya pengirim atau Admin yang dapat mengubah data, serta Konsumsi tetap bisa diedit oleh lapak<br/>• Perbaikan tampilan catatan target produksi lebih luas, info pemakaian bahan resep di Stock Lapak, dan sinkronisasi POS otomatis khusus POS lokal",
+  "commit": "0c67bec",
+  "publishedAt": "2026-12-08T12:04:30+07:00",
+  "sha256": "3423cb78244f02547e4493748c4e9141fe095aeeea9796bfb118b4b3879e216f",
+  "size": 41515956
 }

@@ -1,3 +1,9 @@
+## v261208-120329 — 08 Dec 2026 12:03
+
+- Dukungan Hasil Sampingan pada resep yang otomatis menambah stok barang sampingan di Stock Produksi, Stock Lapak, dan Laporan Pemakaian Barang
+- Tampilan estimasi gabungan Terpakai beserta rincian hitung dan Selisih pada baris Satuan Keterangan di Stock Lapak dan Stock di Lapak
+- Rincian pemakaian bahan per menu beserta opsi estimasi resep di Stock Lapak, penyembunyian barang non-lapak dari halaman lapak, dan penyempurnaan label
+
 ## v261207-135337 — 07 Dec 2026 13:53
 
 - Input produksi resep di Stock Lapak kini mendukung input bahan adonan dengan patokan estimasi, input hasil jadi aktual, dan selisih hasil produksi
@@ -240,6 +246,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
