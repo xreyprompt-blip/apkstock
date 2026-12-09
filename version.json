@@ -1,10 +1,10 @@
 {
-  "version": "261208-120329",
-  "versionCode": 61041809,
+  "version": "261209-191601",
+  "versionCode": 61154161,
   "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/latest/download/com.noraji.nznoraji-Signed.apk",
-  "changelog": "• <b>[Baru]</b> Dukungan Hasil Sampingan pada resep yang otomatis menambah stok barang sampingan di Stock Produksi, Stock Lapak, dan Laporan Pemakaian Barang<br/>• <b>[Baru]</b> Tampilan estimasi gabungan Terpakai beserta rincian hitung dan Selisih pada baris Satuan Keterangan di Stock Lapak dan Stock di Lapak<br/>• <b>[Baru]</b> Rincian pemakaian bahan per menu beserta opsi estimasi resep di Stock Lapak, penyembunyian barang non-lapak dari halaman lapak, dan penyempurnaan label<br/>• Input produksi resep di Stock Lapak kini mendukung input bahan adonan dengan patokan estimasi, input hasil jadi aktual, dan selisih hasil produksi<br/>• Pengiriman tambahan tanpa order dari Gudang kini khusus oleh bagian ACC Gudang atau Admin, serta pengelompokan pilihan Tujuan per unit usaha di Tambahan dan Transfer<br/>• Dukungan lepas barang gabungan yang belum terpakai di Inventory Gabungan serta peningkatan kecepatan dan akurasi hitung resep di Stock Lapak<br/>• Kolom Operator di Stock Lapak kini menampilkan jam input WIB dan bisa diklik untuk melihat riwayat aktivitas<br/>• Pembatasan hak edit dan hapus di Terima Barang dan Transfer Unit agar hanya pengirim atau Admin yang dapat mengubah data, serta Konsumsi tetap bisa diedit oleh lapak<br/>• Perbaikan tampilan catatan target produksi lebih luas, info pemakaian bahan resep di Stock Lapak, dan sinkronisasi POS otomatis khusus POS lokal",
-  "commit": "0c67bec",
-  "publishedAt": "2026-12-08T12:04:30+07:00",
-  "sha256": "3423cb78244f02547e4493748c4e9141fe095aeeea9796bfb118b4b3879e216f",
-  "size": 41515956
+  "changelog": "• <b>[Baru]</b> Input Gabungan dua kotak satuan besar dan satuan dasar pada halaman Stock Lapak, Gudang, Sub Gudang, Produksi, serta dialog Tambahan, Transfer, dan ACC Order Beli<br/>• <b>[Baru]</b> Tabel Penjualan Resep di Stock Lapak untuk menu jualan tanpa stok yang otomatis memotong bahan baku dari penjualan Aplikasi dan Ojol, termasuk hitung Selisih gabungan Penjualan dan Resep<br/>• <b>[Baru]</b> Kotak pencarian cepat saat memilih barang dan divisi di pengaturan Resep maupun Master Barang, serta peringatan otomatis saat konfigurasi resep belum lengkap<br/>• Dukungan Hasil Sampingan pada resep yang otomatis menambah stok barang sampingan di Stock Produksi, Stock Lapak, dan Laporan Pemakaian Barang<br/>• Tampilan estimasi gabungan Terpakai beserta rincian hitung dan Selisih pada baris Satuan Keterangan di Stock Lapak dan Stock di Lapak<br/>• Rincian pemakaian bahan per menu beserta opsi estimasi resep di Stock Lapak, penyembunyian barang non-lapak dari halaman lapak, dan penyempurnaan label",
+  "commit": "cce1ee6",
+  "publishedAt": "2026-12-09T19:17:18+07:00",
+  "sha256": "92c945b4d17f808c94637fcb8c678e0b14e13c8e7f8eb7fbe3ecfa93d490ab69",
+  "size": 41095383
 }

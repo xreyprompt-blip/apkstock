@@ -1,3 +1,9 @@
+## v261209-191601 — 09 Dec 2026 19:16
+
+- Input Gabungan dua kotak satuan besar dan satuan dasar pada halaman Stock Lapak, Gudang, Sub Gudang, Produksi, serta dialog Tambahan, Transfer, dan ACC Order Beli
+- Tabel Penjualan Resep di Stock Lapak untuk menu jualan tanpa stok yang otomatis memotong bahan baku dari penjualan Aplikasi dan Ojol, termasuk hitung Selisih gabungan Penjualan dan Resep
+- Kotak pencarian cepat saat memilih barang dan divisi di pengaturan Resep maupun Master Barang, serta peringatan otomatis saat konfigurasi resep belum lengkap
+
 ## v261208-120329 — 08 Dec 2026 12:03
 
 - Dukungan Hasil Sampingan pada resep yang otomatis menambah stok barang sampingan di Stock Produksi, Stock Lapak, dan Laporan Pemakaian Barang
@@ -246,6 +252,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
