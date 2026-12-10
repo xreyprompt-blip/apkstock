@@ -1,3 +1,11 @@
+## v261210-194646 — 10 Dec 2026 19:46
+
+- Opsi Resep Lapak Pasti habis dan Produksi otomatis dari Terpakai bahan
+- Pilihan satuan pada pengaturan Resep agar takaran bahan dan hasil bisa diisi sesuai satuan masing-masing
+- Tampilan baru pengaturan Barang dengan 4 tab (Umum, Lapak, Gudang, Produksi) beserta peringatan divisi
+- Pilihan Asal Barang lintas unit di tab Produksi untuk memotong stok gudang unit asal secara otomatis
+- Penyempurnaan tampilan input satuan gabungan dan kerapian tabel di layar HP
+
 ## v261209-191601 — 09 Dec 2026 19:16
 
 - Input Gabungan dua kotak satuan besar dan satuan dasar pada halaman Stock Lapak, Gudang, Sub Gudang, Produksi, serta dialog Tambahan, Transfer, dan ACC Order Beli
@@ -252,6 +260,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 

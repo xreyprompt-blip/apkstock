@@ -1,10 +1,10 @@
 {
-  "version": "261209-191601",
-  "versionCode": 61154161,
+  "version": "261210-194646",
+  "versionCode": 61242406,
   "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/latest/download/com.noraji.nznoraji-Signed.apk",
-  "changelog": "• <b>[Baru]</b> Input Gabungan dua kotak satuan besar dan satuan dasar pada halaman Stock Lapak, Gudang, Sub Gudang, Produksi, serta dialog Tambahan, Transfer, dan ACC Order Beli<br/>• <b>[Baru]</b> Tabel Penjualan Resep di Stock Lapak untuk menu jualan tanpa stok yang otomatis memotong bahan baku dari penjualan Aplikasi dan Ojol, termasuk hitung Selisih gabungan Penjualan dan Resep<br/>• <b>[Baru]</b> Kotak pencarian cepat saat memilih barang dan divisi di pengaturan Resep maupun Master Barang, serta peringatan otomatis saat konfigurasi resep belum lengkap<br/>• Dukungan Hasil Sampingan pada resep yang otomatis menambah stok barang sampingan di Stock Produksi, Stock Lapak, dan Laporan Pemakaian Barang<br/>• Tampilan estimasi gabungan Terpakai beserta rincian hitung dan Selisih pada baris Satuan Keterangan di Stock Lapak dan Stock di Lapak<br/>• Rincian pemakaian bahan per menu beserta opsi estimasi resep di Stock Lapak, penyembunyian barang non-lapak dari halaman lapak, dan penyempurnaan label",
-  "commit": "cce1ee6",
-  "publishedAt": "2026-12-09T19:17:18+07:00",
-  "sha256": "92c945b4d17f808c94637fcb8c678e0b14e13c8e7f8eb7fbe3ecfa93d490ab69",
-  "size": 41095383
+  "changelog": "• <b>[Baru]</b> Opsi Resep Lapak Pasti habis dan Produksi otomatis dari Terpakai bahan<br/>• <b>[Baru]</b> Pilihan satuan pada pengaturan Resep agar takaran bahan dan hasil bisa diisi sesuai satuan masing-masing<br/>• <b>[Baru]</b> Tampilan baru pengaturan Barang dengan 4 tab (Umum, Lapak, Gudang, Produksi) beserta peringatan divisi<br/>• <b>[Baru]</b> Pilihan Asal Barang lintas unit di tab Produksi untuk memotong stok gudang unit asal secara otomatis<br/>• <b>[Baru]</b> Penyempurnaan tampilan input satuan gabungan dan kerapian tabel di layar HP<br/>• Input Gabungan dua kotak satuan besar dan satuan dasar pada halaman Stock Lapak, Gudang, Sub Gudang, Produksi, serta dialog Tambahan, Transfer, dan ACC Order Beli<br/>• Tabel Penjualan Resep di Stock Lapak untuk menu jualan tanpa stok yang otomatis memotong bahan baku dari penjualan Aplikasi dan Ojol, termasuk hitung Selisih gabungan Penjualan dan Resep<br/>• Kotak pencarian cepat saat memilih barang dan divisi di pengaturan Resep maupun Master Barang, serta peringatan otomatis saat konfigurasi resep belum lengkap",
+  "commit": "fe2b00f",
+  "publishedAt": "2026-12-10T19:47:59+07:00",
+  "sha256": "2cd5716ff7a4b3c52eaffdd485ba6c79aa518893dae35d4d991f639825481d1e",
+  "size": 41536436
 }
