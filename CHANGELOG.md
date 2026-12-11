@@ -1,3 +1,9 @@
+## v261211-221209 — 11 Dec 2026 22:12
+
+- Penyatuan alur Asal Barang, kolom Order, dan ACC pada halaman Stock Gudang serta Produksi, termasuk dukungan order beli dan pengiriman dari gudang untuk Produksi
+- Sinkronisasi stok Gudang dan Produksi otomatis saat ACC pengiriman barang, serta pembaruan perhitungan terpakai dan laporan Pergerakan Barang
+- Penyempurnaan label tampilan pada Stock Lapak, pengaturan Barang, dan Resep, serta pelebaran kotak input satuan gabungan agar lebih nyaman dipakai
+
 ## v261210-194646 — 10 Dec 2026 19:46
 
 - Opsi Resep Lapak Pasti habis dan Produksi otomatis dari Terpakai bahan
@@ -260,6 +266,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 

@@ -1,10 +1,10 @@
 {
-  "version": "261210-194646",
-  "versionCode": 61242406,
+  "version": "261211-221209",
+  "versionCode": 61337529,
   "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/latest/download/com.noraji.nznoraji-Signed.apk",
-  "changelog": "• <b>[Baru]</b> Opsi Resep Lapak Pasti habis dan Produksi otomatis dari Terpakai bahan<br/>• <b>[Baru]</b> Pilihan satuan pada pengaturan Resep agar takaran bahan dan hasil bisa diisi sesuai satuan masing-masing<br/>• <b>[Baru]</b> Tampilan baru pengaturan Barang dengan 4 tab (Umum, Lapak, Gudang, Produksi) beserta peringatan divisi<br/>• <b>[Baru]</b> Pilihan Asal Barang lintas unit di tab Produksi untuk memotong stok gudang unit asal secara otomatis<br/>• <b>[Baru]</b> Penyempurnaan tampilan input satuan gabungan dan kerapian tabel di layar HP<br/>• Input Gabungan dua kotak satuan besar dan satuan dasar pada halaman Stock Lapak, Gudang, Sub Gudang, Produksi, serta dialog Tambahan, Transfer, dan ACC Order Beli<br/>• Tabel Penjualan Resep di Stock Lapak untuk menu jualan tanpa stok yang otomatis memotong bahan baku dari penjualan Aplikasi dan Ojol, termasuk hitung Selisih gabungan Penjualan dan Resep<br/>• Kotak pencarian cepat saat memilih barang dan divisi di pengaturan Resep maupun Master Barang, serta peringatan otomatis saat konfigurasi resep belum lengkap",
-  "commit": "fe2b00f",
-  "publishedAt": "2026-12-10T19:47:59+07:00",
-  "sha256": "2cd5716ff7a4b3c52eaffdd485ba6c79aa518893dae35d4d991f639825481d1e",
-  "size": 41536436
+  "changelog": "• <b>[Baru]</b> Penyatuan alur Asal Barang, kolom Order, dan ACC pada halaman Stock Gudang serta Produksi, termasuk dukungan order beli dan pengiriman dari gudang untuk Produksi<br/>• <b>[Baru]</b> Sinkronisasi stok Gudang dan Produksi otomatis saat ACC pengiriman barang, serta pembaruan perhitungan terpakai dan laporan Pergerakan Barang<br/>• <b>[Baru]</b> Penyempurnaan label tampilan pada Stock Lapak, pengaturan Barang, dan Resep, serta pelebaran kotak input satuan gabungan agar lebih nyaman dipakai<br/>• Opsi Resep Lapak Pasti habis dan Produksi otomatis dari Terpakai bahan<br/>• Pilihan satuan pada pengaturan Resep agar takaran bahan dan hasil bisa diisi sesuai satuan masing-masing<br/>• Tampilan baru pengaturan Barang dengan 4 tab (Umum, Lapak, Gudang, Produksi) beserta peringatan divisi<br/>• Pilihan Asal Barang lintas unit di tab Produksi untuk memotong stok gudang unit asal secara otomatis<br/>• Penyempurnaan tampilan input satuan gabungan dan kerapian tabel di layar HP",
+  "commit": "f859af4",
+  "publishedAt": "2026-12-11T22:13:08+07:00",
+  "sha256": "6447d138811bc5649c3bcf4e8b1f6280a69345c0ee42cc5b7b82621d100443ca",
+  "size": 41115863
 }
