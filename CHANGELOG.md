@@ -1,3 +1,10 @@
+## v261213-185520 — 13 Dec 2026 18:55
+
+- Pemisahan hak order dan ACC antara Gudang dan Produksi untuk pengiriman ke Lapak
+- Penyederhanaan tampilan stok dan satuan agar staff non-admin hanya melihat satuan utama tanpa konversi tambahan
+- Penyempurnaan tampilan pengaturan Barang, Resep, dan Stock Lapak agar lebih ringkas dan jelas
+- Perbaikan bug tambah pengiriman dan sinkronisasi tampilan stok di halaman Produksi serta Gudang
+
 ## v261211-221209 — 11 Dec 2026 22:12
 
 - Penyatuan alur Asal Barang, kolom Order, dan ACC pada halaman Stock Gudang serta Produksi, termasuk dukungan order beli dan pengiriman dari gudang untuk Produksi
@@ -266,6 +273,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
