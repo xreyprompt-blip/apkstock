@@ -1,3 +1,11 @@
+## v261218-215451 — 18 Dec 2026 21:54
+
+- Pengaturan Satuan Order tersendiri untuk Gudang dan Produksi yang otomatis diterapkan pada input order, Order Beli, serta pengiriman dan transfer
+- Penggabungan tujuan Gudang, Produksi, dan Lapak menjadi satu halaman dan satu notifikasi Beranda untuk unit luar dengan satu lapak
+- Pencatatan produksi per tahapan bahan dan hasil langsung di halaman Tambahan dan Transfer untuk resep lapak
+- Tampilan nama pengorder pada daftar Pesanan Kemarin dan Order Beli, serta penyembunyian menu Sub Gudang pada unit yang tidak memakainya
+- Dukungan tombol Kembali HP untuk menutup jendela dialog serta perbaikan sinkronisasi stok dan tampilan
+
 ## v261213-185520 — 13 Dec 2026 18:55
 
 - Pemisahan hak order dan ACC antara Gudang dan Produksi untuk pengiriman ke Lapak
@@ -273,6 +281,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 

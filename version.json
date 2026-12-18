@@ -1,10 +1,10 @@
 {
-  "version": "261213-185520",
-  "versionCode": 61498520,
+  "version": "261218-215451",
+  "versionCode": 61941291,
   "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/latest/download/com.noraji.nznoraji-Signed.apk",
-  "changelog": "• <b>[Baru]</b> Pemisahan hak order dan ACC antara Gudang dan Produksi untuk pengiriman ke Lapak<br/>• <b>[Baru]</b> Penyederhanaan tampilan stok dan satuan agar staff non-admin hanya melihat satuan utama tanpa konversi tambahan<br/>• <b>[Baru]</b> Penyempurnaan tampilan pengaturan Barang, Resep, dan Stock Lapak agar lebih ringkas dan jelas<br/>• <b>[Baru]</b> Perbaikan bug tambah pengiriman dan sinkronisasi tampilan stok di halaman Produksi serta Gudang<br/>• Penyatuan alur Asal Barang, kolom Order, dan ACC pada halaman Stock Gudang serta Produksi, termasuk dukungan order beli dan pengiriman dari gudang untuk Produksi<br/>• Sinkronisasi stok Gudang dan Produksi otomatis saat ACC pengiriman barang, serta pembaruan perhitungan terpakai dan laporan Pergerakan Barang<br/>• Penyempurnaan label tampilan pada Stock Lapak, pengaturan Barang, dan Resep, serta pelebaran kotak input satuan gabungan agar lebih nyaman dipakai",
-  "commit": "531d255",
-  "publishedAt": "2026-12-13T18:56:16+07:00",
-  "sha256": "5dd0825d0f937c6ae01b14426c2fad753b67ad49a9777bca78c97cbd7a672ffc",
-  "size": 41556916
+  "changelog": "• Pengaturan Satuan Order tersendiri untuk Gudang dan Produksi yang otomatis diterapkan pada input order, Order Beli, serta pengiriman dan transfer<br/>• Penggabungan tujuan Gudang, Produksi, dan Lapak menjadi satu halaman dan satu notifikasi Beranda untuk unit luar dengan satu lapak<br/>• Pencatatan produksi per tahapan bahan dan hasil langsung di halaman Tambahan dan Transfer untuk resep lapak<br/>• Tampilan nama pengorder pada daftar Pesanan Kemarin dan Order Beli, serta penyembunyian menu Sub Gudang pada unit yang tidak memakainya<br/>• Dukungan tombol Kembali HP untuk menutup jendela dialog serta perbaikan sinkronisasi stok dan tampilan",
+  "commit": "781a8a6",
+  "publishedAt": "2026-12-18T21:55:46+07:00",
+  "sha256": "a055e35c50a9bd8e7289510215d0f2ee8cebd6d9c610578d4adc8c965ee62f82",
+  "size": 41160919
 }
