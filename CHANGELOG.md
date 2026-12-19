@@ -1,3 +1,7 @@
+## v261219-134104 — 19 Dec 2026 13:41
+
+- Persiapan fitur unduh dan pasang pembaruan langsung dari dalam aplikasi
+
 ## v261218-215451 — 18 Dec 2026 21:54
 
 - Pengaturan Satuan Order tersendiri untuk Gudang dan Produksi yang otomatis diterapkan pada input order, Order Beli, serta pengiriman dan transfer
@@ -281,6 +285,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 

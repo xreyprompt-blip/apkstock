@@ -1,10 +1,10 @@
 {
-  "version": "261218-215451",
-  "versionCode": 61941291,
-  "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/latest/download/com.noraji.nznoraji-Signed.apk",
-  "changelog": "• Pengaturan Satuan Order tersendiri untuk Gudang dan Produksi yang otomatis diterapkan pada input order, Order Beli, serta pengiriman dan transfer<br/>• Penggabungan tujuan Gudang, Produksi, dan Lapak menjadi satu halaman dan satu notifikasi Beranda untuk unit luar dengan satu lapak<br/>• Pencatatan produksi per tahapan bahan dan hasil langsung di halaman Tambahan dan Transfer untuk resep lapak<br/>• Tampilan nama pengorder pada daftar Pesanan Kemarin dan Order Beli, serta penyembunyian menu Sub Gudang pada unit yang tidak memakainya<br/>• Dukungan tombol Kembali HP untuk menutup jendela dialog serta perbaikan sinkronisasi stok dan tampilan",
+  "version": "261219-134104",
+  "versionCode": 61998064,
+  "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/download/v261219-134104/com.noraji.nznoraji-Signed.apk",
+  "changelog": "• <b>[Baru]</b> Persiapan fitur unduh dan pasang pembaruan langsung dari dalam aplikasi<br/>• Pengaturan Satuan Order tersendiri untuk Gudang dan Produksi yang otomatis diterapkan pada input order, Order Beli, serta pengiriman dan transfer<br/>• Penggabungan tujuan Gudang, Produksi, dan Lapak menjadi satu halaman dan satu notifikasi Beranda untuk unit luar dengan satu lapak<br/>• Pencatatan produksi per tahapan bahan dan hasil langsung di halaman Tambahan dan Transfer untuk resep lapak<br/>• Tampilan nama pengorder pada daftar Pesanan Kemarin dan Order Beli, serta penyembunyian menu Sub Gudang pada unit yang tidak memakainya<br/>• Dukungan tombol Kembali HP untuk menutup jendela dialog serta perbaikan sinkronisasi stok dan tampilan",
   "commit": "781a8a6",
-  "publishedAt": "2026-12-18T21:55:46+07:00",
-  "sha256": "a055e35c50a9bd8e7289510215d0f2ee8cebd6d9c610578d4adc8c965ee62f82",
-  "size": 41160919
+  "publishedAt": "2026-12-19T13:43:22+07:00",
+  "sha256": "6897e49436e07225a6885ac8b21232befe5db7bbb85397327a5dc14534b46736",
+  "size": 41602040
 }
