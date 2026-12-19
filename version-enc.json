@@ -1,0 +1,10 @@
+{
+  "version": "261219-141627",
+  "versionCode": 62000187,
+  "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/download/v261219-141627/nznoraji-update.enc",
+  "changelog": "• <b>[Baru]</b> Tampilan lokasi dan unit usaha yang lebih rapi di halaman Beranda<br/>• Persiapan fitur unduh dan pasang pembaruan langsung dari dalam aplikasi<br/>• Pengaturan Satuan Order tersendiri untuk Gudang dan Produksi yang otomatis diterapkan pada input order, Order Beli, serta pengiriman dan transfer<br/>• Penggabungan tujuan Gudang, Produksi, dan Lapak menjadi satu halaman dan satu notifikasi Beranda untuk unit luar dengan satu lapak<br/>• Pencatatan produksi per tahapan bahan dan hasil langsung di halaman Tambahan dan Transfer untuk resep lapak<br/>• Tampilan nama pengorder pada daftar Pesanan Kemarin dan Order Beli, serta penyembunyian menu Sub Gudang pada unit yang tidak memakainya<br/>• Dukungan tombol Kembali HP untuk menutup jendela dialog serta perbaikan sinkronisasi stok dan tampilan",
+  "commit": "390e922",
+  "publishedAt": "2026-12-19T14:17:17+07:00",
+  "sha256": "fd8293e0e626fe9066c74d38fd5f7c56c53e8eb9cab6e48f0c03da01c5e1217c",
+  "size": 41169220
+}

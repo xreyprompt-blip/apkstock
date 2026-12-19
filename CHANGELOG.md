@@ -1,3 +1,7 @@
+## v261219-141627 — 19 Dec 2026 14:16
+
+- Tampilan lokasi dan unit usaha yang lebih rapi di halaman Beranda
+
 ## v261219-134104 — 19 Dec 2026 13:41
 
 - Persiapan fitur unduh dan pasang pembaruan langsung dari dalam aplikasi
@@ -285,6 +289,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
