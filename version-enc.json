@@ -1,10 +1,10 @@
 {
-  "version": "261220-204747",
-  "versionCode": 62110067,
-  "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/download/v261220-204747/nznoraji-update.enc",
-  "changelog": "• <b>[Baru]</b> Perbaikan error gagal mengunduh update di dalam aplikasi Android<br/>• Perbaikan input koma pada angka desimal agar koma tidak hilang saat mengetik dan angka tidak terhapus saat salah ketik titik<br/>• Perbaikan input angka desimal agar selalu menerima koma dan menolak titik sesuai format Indonesia<br/>• Perbaikan error tampilan saat membuka halaman Tambahan dan Transfer<br/>• Perbaikan tombol Kembali HP agar kembali ke halaman sebelumnya dan tidak langsung keluar aplikasi<br/>• Perbaikan kolom catatan produksi agar otomatis menyesuaikan tinggi teks<br/>• Tampilan header Beranda lebih ringkas dengan label lokasi Pusat dan unit usaha aktif<br/>• Pilihan satuan bahan dan hasil pada catat produksi lapak, serta tampilan baris produksi lapak lebih sederhana<br/>• Pengaturan penerima Order Beli per barang dan opsi sembunyikan keterangan satuan di lapak<br/>• Input angka desimal otomatis memakai koma dan mengunci tombol simpan jika masih ada angka memakai titik",
-  "commit": "c2f8693",
-  "publishedAt": "2026-12-20T20:48:22+07:00",
-  "sha256": "14d6f6d992ea0b909535c8b0bc4a41ab7420d59627fe31a680cd1f68b647d93c",
-  "size": 41614372
+  "version": "261221-001720",
+  "versionCode": 62122640,
+  "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/download/v261221-001720/nznoraji-update.enc",
+  "changelog": "• <b>[Baru]</b> Label Bahan Baku, Menghasilkan, dan Barang Jadi pada dialog catat produksi lapak<br/>• <b>[Baru]</b> Perbaikan lebar dan tampilan teks pilihan Tujuan pada halaman Tambahan dan Transfer<br/>• Perbaikan error gagal mengunduh update di dalam aplikasi Android<br/>• Perbaikan input koma pada angka desimal agar koma tidak hilang saat mengetik dan angka tidak terhapus saat salah ketik titik<br/>• Perbaikan input angka desimal agar selalu menerima koma dan menolak titik sesuai format Indonesia<br/>• Perbaikan error tampilan saat membuka halaman Tambahan dan Transfer<br/>• Perbaikan tombol Kembali HP agar kembali ke halaman sebelumnya dan tidak langsung keluar aplikasi<br/>• Perbaikan kolom catatan produksi agar otomatis menyesuaikan tinggi teks<br/>• Tampilan header Beranda lebih ringkas dengan label lokasi Pusat dan unit usaha aktif<br/>• Pilihan satuan bahan dan hasil pada catat produksi lapak, serta tampilan baris produksi lapak lebih sederhana",
+  "commit": "512d7a5",
+  "publishedAt": "2026-12-21T00:18:27+07:00",
+  "sha256": "f10526322e34facf724d22b6d7c6015e9a430f44f1ff79247569f6c9c55d8178",
+  "size": 41181508
 }

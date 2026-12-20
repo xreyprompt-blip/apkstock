@@ -1,3 +1,8 @@
+## v261221-001720 — 21 Dec 2026 00:17
+
+- Label Bahan Baku, Menghasilkan, dan Barang Jadi pada dialog catat produksi lapak
+- Perbaikan lebar dan tampilan teks pilihan Tujuan pada halaman Tambahan dan Transfer
+
 ## v261220-204747 — 20 Dec 2026 20:47
 
 - Perbaikan error gagal mengunduh update di dalam aplikasi Android
@@ -316,6 +321,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
