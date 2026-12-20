@@ -1,10 +1,10 @@
 {
-  "version": "261219-141627",
-  "versionCode": 62000187,
-  "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/download/v261219-141627/nznoraji-update.enc",
-  "changelog": "• <b>[Baru]</b> Tampilan lokasi dan unit usaha yang lebih rapi di halaman Beranda<br/>• Persiapan fitur unduh dan pasang pembaruan langsung dari dalam aplikasi<br/>• Pengaturan Satuan Order tersendiri untuk Gudang dan Produksi yang otomatis diterapkan pada input order, Order Beli, serta pengiriman dan transfer<br/>• Penggabungan tujuan Gudang, Produksi, dan Lapak menjadi satu halaman dan satu notifikasi Beranda untuk unit luar dengan satu lapak<br/>• Pencatatan produksi per tahapan bahan dan hasil langsung di halaman Tambahan dan Transfer untuk resep lapak<br/>• Tampilan nama pengorder pada daftar Pesanan Kemarin dan Order Beli, serta penyembunyian menu Sub Gudang pada unit yang tidak memakainya<br/>• Dukungan tombol Kembali HP untuk menutup jendela dialog serta perbaikan sinkronisasi stok dan tampilan",
-  "commit": "390e922",
-  "publishedAt": "2026-12-19T14:17:17+07:00",
-  "sha256": "fd8293e0e626fe9066c74d38fd5f7c56c53e8eb9cab6e48f0c03da01c5e1217c",
-  "size": 41169220
+  "version": "261220-185713",
+  "versionCode": 62103433,
+  "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/download/v261220-185713/nznoraji-update.enc",
+  "changelog": "• <b>[Baru]</b> Tampilan header Beranda lebih ringkas dengan label lokasi Pusat dan unit usaha aktif<br/>• <b>[Baru]</b> Pilihan satuan bahan dan hasil pada catat produksi lapak, serta tampilan baris produksi lapak lebih sederhana<br/>• <b>[Baru]</b> Pengaturan penerima Order Beli per barang dan opsi sembunyikan keterangan satuan di lapak<br/>• <b>[Baru]</b> Input angka desimal otomatis memakai koma dan mengunci tombol simpan jika masih ada angka memakai titik<br/>• <b>[Baru]</b> Perbaikan tombol Kembali HP agar menutup dialog terlebih dahulu sebelum keluar halaman<br/>• <b>[Baru]</b> Perbaikan pilihan Tujuan pada Tambahan dan Transfer serta akses Order Beli lintas unit<br/>• Tampilan lokasi dan unit usaha yang lebih rapi di halaman Beranda<br/>• Persiapan fitur unduh dan pasang pembaruan langsung dari dalam aplikasi<br/>• Pengaturan Satuan Order tersendiri untuk Gudang dan Produksi yang otomatis diterapkan pada input order, Order Beli, serta pengiriman dan transfer<br/>• Penggabungan tujuan Gudang, Produksi, dan Lapak menjadi satu halaman dan satu notifikasi Beranda untuk unit luar dengan satu lapak",
+  "commit": "f575bb9",
+  "publishedAt": "2026-12-20T18:59:36+07:00",
+  "sha256": "dd69e44424baa7f22eafbf20eae67f619b8995667b228dd7e7e7d1a702657ec2",
+  "size": 41614372
 }

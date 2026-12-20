@@ -1,3 +1,12 @@
+## v261220-185713 — 20 Dec 2026 18:57
+
+- Tampilan header Beranda lebih ringkas dengan label lokasi Pusat dan unit usaha aktif
+- Pilihan satuan bahan dan hasil pada catat produksi lapak, serta tampilan baris produksi lapak lebih sederhana
+- Pengaturan penerima Order Beli per barang dan opsi sembunyikan keterangan satuan di lapak
+- Input angka desimal otomatis memakai koma dan mengunci tombol simpan jika masih ada angka memakai titik
+- Perbaikan tombol Kembali HP agar menutup dialog terlebih dahulu sebelum keluar halaman
+- Perbaikan pilihan Tujuan pada Tambahan dan Transfer serta akses Order Beli lintas unit
+
 ## v261219-141627 — 19 Dec 2026 14:16
 
 - Tampilan lokasi dan unit usaha yang lebih rapi di halaman Beranda
@@ -289,6 +298,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
