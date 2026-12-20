@@ -1,10 +1,10 @@
 {
-  "version": "261220-185713",
-  "versionCode": 62103433,
-  "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/download/v261220-185713/nznoraji-update.enc",
-  "changelog": "• <b>[Baru]</b> Tampilan header Beranda lebih ringkas dengan label lokasi Pusat dan unit usaha aktif<br/>• <b>[Baru]</b> Pilihan satuan bahan dan hasil pada catat produksi lapak, serta tampilan baris produksi lapak lebih sederhana<br/>• <b>[Baru]</b> Pengaturan penerima Order Beli per barang dan opsi sembunyikan keterangan satuan di lapak<br/>• <b>[Baru]</b> Input angka desimal otomatis memakai koma dan mengunci tombol simpan jika masih ada angka memakai titik<br/>• <b>[Baru]</b> Perbaikan tombol Kembali HP agar menutup dialog terlebih dahulu sebelum keluar halaman<br/>• <b>[Baru]</b> Perbaikan pilihan Tujuan pada Tambahan dan Transfer serta akses Order Beli lintas unit<br/>• Tampilan lokasi dan unit usaha yang lebih rapi di halaman Beranda<br/>• Persiapan fitur unduh dan pasang pembaruan langsung dari dalam aplikasi<br/>• Pengaturan Satuan Order tersendiri untuk Gudang dan Produksi yang otomatis diterapkan pada input order, Order Beli, serta pengiriman dan transfer<br/>• Penggabungan tujuan Gudang, Produksi, dan Lapak menjadi satu halaman dan satu notifikasi Beranda untuk unit luar dengan satu lapak",
-  "commit": "f575bb9",
-  "publishedAt": "2026-12-20T18:59:36+07:00",
-  "sha256": "dd69e44424baa7f22eafbf20eae67f619b8995667b228dd7e7e7d1a702657ec2",
-  "size": 41614372
+  "version": "261220-192351",
+  "versionCode": 62105031,
+  "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/download/v261220-192351/nznoraji-update.enc",
+  "changelog": "• <b>[Baru]</b> Perbaikan error tampilan saat membuka halaman Tambahan dan Transfer<br/>• <b>[Baru]</b> Perbaikan tombol Kembali HP agar kembali ke halaman sebelumnya dan tidak langsung keluar aplikasi<br/>• <b>[Baru]</b> Perbaikan kolom catatan produksi agar otomatis menyesuaikan tinggi teks<br/>• Tampilan header Beranda lebih ringkas dengan label lokasi Pusat dan unit usaha aktif<br/>• Pilihan satuan bahan dan hasil pada catat produksi lapak, serta tampilan baris produksi lapak lebih sederhana<br/>• Pengaturan penerima Order Beli per barang dan opsi sembunyikan keterangan satuan di lapak<br/>• Input angka desimal otomatis memakai koma dan mengunci tombol simpan jika masih ada angka memakai titik<br/>• Perbaikan tombol Kembali HP agar menutup dialog terlebih dahulu sebelum keluar halaman<br/>• Perbaikan pilihan Tujuan pada Tambahan dan Transfer serta akses Order Beli lintas unit<br/>• Tampilan lokasi dan unit usaha yang lebih rapi di halaman Beranda",
+  "commit": "f98ce15",
+  "publishedAt": "2026-12-20T19:24:38+07:00",
+  "sha256": "a42025c045b2c125d92f20510ff0aadbe6c04d41bb646e5ec603b7f0428f65d9",
+  "size": 41181508
 }

@@ -1,3 +1,9 @@
+## v261220-192351 — 20 Dec 2026 19:23
+
+- Perbaikan error tampilan saat membuka halaman Tambahan dan Transfer
+- Perbaikan tombol Kembali HP agar kembali ke halaman sebelumnya dan tidak langsung keluar aplikasi
+- Perbaikan kolom catatan produksi agar otomatis menyesuaikan tinggi teks
+
 ## v261220-185713 — 20 Dec 2026 18:57
 
 - Tampilan header Beranda lebih ringkas dengan label lokasi Pusat dan unit usaha aktif
@@ -298,6 +304,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
