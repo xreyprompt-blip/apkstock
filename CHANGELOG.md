@@ -1,3 +1,7 @@
+## v261220-204747 — 20 Dec 2026 20:47
+
+- Perbaikan error gagal mengunduh update di dalam aplikasi Android
+
 ## v261220-204057 — 20 Dec 2026 20:40
 
 - Perbaikan input koma pada angka desimal agar koma tidak hilang saat mengetik dan angka tidak terhapus saat salah ketik titik
@@ -312,6 +316,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
