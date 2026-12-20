@@ -1,3 +1,7 @@
+## v261220-195820 — 20 Dec 2026 19:58
+
+- Perbaikan input angka desimal agar selalu menerima koma dan menolak titik sesuai format Indonesia
+
 ## v261220-192351 — 20 Dec 2026 19:23
 
 - Perbaikan error tampilan saat membuka halaman Tambahan dan Transfer
@@ -304,6 +308,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
