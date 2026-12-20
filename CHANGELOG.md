@@ -1,3 +1,7 @@
+## v261220-204057 — 20 Dec 2026 20:40
+
+- Perbaikan input koma pada angka desimal agar koma tidak hilang saat mengetik dan angka tidak terhapus saat salah ketik titik
+
 ## v261220-195820 — 20 Dec 2026 19:58
 
 - Perbaikan input angka desimal agar selalu menerima koma dan menolak titik sesuai format Indonesia
@@ -308,6 +312,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 

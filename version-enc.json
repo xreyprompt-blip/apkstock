@@ -1,10 +1,10 @@
 {
-  "version": "261220-195820",
-  "versionCode": 62107100,
-  "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/download/v261220-195820/nznoraji-update.enc",
-  "changelog": "• <b>[Baru]</b> Perbaikan input angka desimal agar selalu menerima koma dan menolak titik sesuai format Indonesia<br/>• Perbaikan error tampilan saat membuka halaman Tambahan dan Transfer<br/>• Perbaikan tombol Kembali HP agar kembali ke halaman sebelumnya dan tidak langsung keluar aplikasi<br/>• Perbaikan kolom catatan produksi agar otomatis menyesuaikan tinggi teks<br/>• Tampilan header Beranda lebih ringkas dengan label lokasi Pusat dan unit usaha aktif<br/>• Pilihan satuan bahan dan hasil pada catat produksi lapak, serta tampilan baris produksi lapak lebih sederhana<br/>• Pengaturan penerima Order Beli per barang dan opsi sembunyikan keterangan satuan di lapak<br/>• Input angka desimal otomatis memakai koma dan mengunci tombol simpan jika masih ada angka memakai titik<br/>• Perbaikan tombol Kembali HP agar menutup dialog terlebih dahulu sebelum keluar halaman<br/>• Perbaikan pilihan Tujuan pada Tambahan dan Transfer serta akses Order Beli lintas unit",
-  "commit": "60f26ff",
-  "publishedAt": "2026-12-20T19:59:08+07:00",
-  "sha256": "40180e4c2f14ee88b392b7b16ab93f74228ad8cac7c2cbd0d71ae290240199e6",
-  "size": 41614372
+  "version": "261220-204057",
+  "versionCode": 62109657,
+  "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/download/v261220-204057/nznoraji-update.enc",
+  "changelog": "• <b>[Baru]</b> Perbaikan input koma pada angka desimal agar koma tidak hilang saat mengetik dan angka tidak terhapus saat salah ketik titik<br/>• Perbaikan input angka desimal agar selalu menerima koma dan menolak titik sesuai format Indonesia<br/>• Perbaikan error tampilan saat membuka halaman Tambahan dan Transfer<br/>• Perbaikan tombol Kembali HP agar kembali ke halaman sebelumnya dan tidak langsung keluar aplikasi<br/>• Perbaikan kolom catatan produksi agar otomatis menyesuaikan tinggi teks<br/>• Tampilan header Beranda lebih ringkas dengan label lokasi Pusat dan unit usaha aktif<br/>• Pilihan satuan bahan dan hasil pada catat produksi lapak, serta tampilan baris produksi lapak lebih sederhana<br/>• Pengaturan penerima Order Beli per barang dan opsi sembunyikan keterangan satuan di lapak<br/>• Input angka desimal otomatis memakai koma dan mengunci tombol simpan jika masih ada angka memakai titik<br/>• Perbaikan tombol Kembali HP agar menutup dialog terlebih dahulu sebelum keluar halaman",
+  "commit": "2c157d6",
+  "publishedAt": "2026-12-20T20:41:39+07:00",
+  "sha256": "c08d0b2432a5057728d6e7a5c6e2c7d0cc1cc8bf5260539de6ed3bb8445ec443",
+  "size": 41181508
 }
