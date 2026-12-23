@@ -1,10 +1,10 @@
 {
-  "version": "261221-001720",
-  "versionCode": 62122640,
-  "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/download/v261221-001720/nznoraji-update.enc",
-  "changelog": "• <b>[Baru]</b> Label Bahan Baku, Menghasilkan, dan Barang Jadi pada dialog catat produksi lapak<br/>• <b>[Baru]</b> Perbaikan lebar dan tampilan teks pilihan Tujuan pada halaman Tambahan dan Transfer<br/>• Perbaikan error gagal mengunduh update di dalam aplikasi Android<br/>• Perbaikan input koma pada angka desimal agar koma tidak hilang saat mengetik dan angka tidak terhapus saat salah ketik titik<br/>• Perbaikan input angka desimal agar selalu menerima koma dan menolak titik sesuai format Indonesia<br/>• Perbaikan error tampilan saat membuka halaman Tambahan dan Transfer<br/>• Perbaikan tombol Kembali HP agar kembali ke halaman sebelumnya dan tidak langsung keluar aplikasi<br/>• Perbaikan kolom catatan produksi agar otomatis menyesuaikan tinggi teks<br/>• Tampilan header Beranda lebih ringkas dengan label lokasi Pusat dan unit usaha aktif<br/>• Pilihan satuan bahan dan hasil pada catat produksi lapak, serta tampilan baris produksi lapak lebih sederhana",
+  "version": "261223-161937",
+  "versionCode": 62353177,
+  "apkUrl": "https://github.com/xreyprompt-blip/apkstock/releases/download/v261223-161937/nznoraji-update.enc",
+  "changelog": "• Halaman tambah dan edit master barang kini tampil penuh satu halaman agar lebih lega dan nyaman dipakai<br/>• Tampilan mode gelap kini menggunakan warna hitam pekat agar lebih nyaman di mata",
   "commit": "512d7a5",
-  "publishedAt": "2026-12-21T00:18:27+07:00",
-  "sha256": "f10526322e34facf724d22b6d7c6015e9a430f44f1ff79247569f6c9c55d8178",
-  "size": 41181508
+  "publishedAt": "2026-12-23T16:22:03+07:00",
+  "sha256": "c2367d7e01da9786bc93001c711f784a6df7ce7331ccea78e88a862b97ea7937",
+  "size": 41622564
 }

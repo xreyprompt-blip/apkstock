@@ -1,3 +1,8 @@
+## v261223-161937 — 23 Dec 2026 16:19
+
+- Halaman tambah dan edit master barang kini tampil penuh satu halaman agar lebih lega dan nyaman dipakai
+- Tampilan mode gelap kini menggunakan warna hitam pekat agar lebih nyaman di mata
+
 ## v261221-001720 — 21 Dec 2026 00:17
 
 - Label Bahan Baku, Menghasilkan, dan Barang Jadi pada dialog catat produksi lapak
@@ -321,6 +326,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
