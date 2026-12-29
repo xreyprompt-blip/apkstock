@@ -1,3 +1,10 @@
+## v261229-172846 — 29 Dec 2026 17:28
+
+- Halaman tambah dan edit resep kini tampil penuh satu halaman agar lebih lega dan nyaman dipakai
+- Barang jadi pada resep kini bisa diganti saat edit tanpa menghapus bahan dan pengaturan
+- Dukungan opsi Hasil berupa estimasi pada resep produksi input bahan baku, lengkap dengan info Estimasi dan Selisih untuk Admin
+- Perbaikan perhitungan produksi otomatis dari bahan terpakai lintas divisi serta perbaikan bug lainnya
+
 ## v261223-161937 — 23 Dec 2026 16:19
 
 - Halaman tambah dan edit master barang kini tampil penuh satu halaman agar lebih lega dan nyaman dipakai
@@ -326,6 +333,7 @@
 - Pilihan divisi dan barang lebih mudah dipilih serta aman saat hapus data
 - Dukungan satuan keterangan bebas seperti Karung pada input sisa stok
 - Input target produksi dapat dilakukan hingga H+1
+
 
 
 
